@@ -1,0 +1,17 @@
+.appShell {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    background: var(--bg);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow-x: hidden;
+    padding-bottom: 80px;
+}
+
+@media (min-width: 430px) {
+    .appShell {
+        box-shadow: 0 0 40px rgba(0, 0, 0, 0.15);
+    }
+}

@@ -1,0 +1,17 @@
+.chartContainer {
+    margin: 0 var(--sp-md);
+    background: var(--bg);
+    box-shadow: var(--pressed);
+    border-radius: var(--r-md);
+    padding: var(--sp-md);
+}
+
+.chartTitle {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: var(--sp-sm);
+}

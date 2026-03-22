@@ -1,0 +1,23 @@
+.eduHub {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 var(--sp-md);
+    gap: var(--sp-md);
+    padding-bottom: var(--sp-lg);
+}
+
+.eduTitle {
+    font-family: var(--font-mono);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.eduSub {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: -8px;
+    line-height: 1.5;
+}

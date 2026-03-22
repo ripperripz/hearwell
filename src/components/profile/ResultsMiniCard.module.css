@@ -1,0 +1,47 @@
+.miniCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-sm);
+}
+
+.miniGauge {
+    transform: scale(0.6);
+    transform-origin: center;
+    margin: -20px 0;
+}
+
+.miniInfo {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-xs);
+}
+
+.bandDot {
+    width: 10px;
+    height: 10px;
+    border-radius: var(--r-full);
+    flex-shrink: 0;
+}
+
+.bandText {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.emptyCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-md);
+    text-align: center;
+}
+
+.emptyTitle {
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+}

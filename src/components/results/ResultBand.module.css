@@ -1,0 +1,35 @@
+.resultBand {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-md);
+    padding: var(--sp-md);
+    border-radius: var(--r-lg);
+    background: var(--bg);
+    box-shadow: var(--raised);
+    margin: 0 var(--sp-md);
+    border-left: 4px solid var(--band-color);
+}
+
+.bandIcon {
+    flex-shrink: 0;
+}
+
+.bandContent {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bandLabel {
+    font-family: var(--font-mono);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.bandDescription {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.5;
+}

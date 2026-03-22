@@ -1,0 +1,100 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 150;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.sheet {
+    background: var(--bg);
+    border-radius: var(--r-xl) var(--r-xl) 0 0;
+    padding: var(--sp-md) var(--sp-lg) var(--sp-xl);
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-md);
+    position: relative;
+}
+
+.dragHandle {
+    width: 40px;
+    height: 4px;
+    border-radius: 2px;
+    background: var(--dark2);
+    margin: 0 auto var(--sp-xs);
+}
+
+.sheetTitle {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--text);
+    text-align: center;
+}
+
+.optionsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-sm);
+}
+
+.optionCard {
+    cursor: pointer;
+    transition: box-shadow var(--t-fast), transform var(--t-fast);
+}
+
+.optionCard:active {
+    box-shadow: var(--pressed-sm);
+    transform: scale(0.98);
+}
+
+.optionInner {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-md);
+}
+
+.optionOrb {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    box-shadow: var(--raised-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    flex-shrink: 0;
+}
+
+.optionLabel {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.closeBtn {
+    position: absolute;
+    top: var(--sp-md);
+    right: var(--sp-lg);
+    width: 32px;
+    height: 32px;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    box-shadow: var(--raised-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+    transition: all var(--t-fast);
+}
+
+.closeBtn:active {
+    box-shadow: var(--pressed-sm);
+    transform: scale(0.95);
+}

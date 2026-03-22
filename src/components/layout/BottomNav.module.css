@@ -1,0 +1,41 @@
+.bottomNav {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: var(--sp-sm) var(--sp-md);
+    padding-bottom: calc(var(--sp-sm) + env(safe-area-inset-bottom, 8px));
+    background: var(--bg);
+    z-index: 999;
+}
+
+.navItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: var(--sp-xs) var(--sp-sm);
+    border-radius: var(--r-md);
+    background: var(--bg);
+    box-shadow: var(--raised-sm);
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 500;
+    transition: all var(--t-fast);
+    min-width: 64px;
+}
+
+.navItem:active {
+    box-shadow: var(--pressed-sm);
+    transform: scale(0.95);
+}
+
+.navItemActive {
+    color: var(--primary);
+    box-shadow: var(--pressed-sm);
+    font-weight: 700;
+}

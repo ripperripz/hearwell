@@ -1,0 +1,26 @@
+.nmCard {
+    background: var(--bg);
+    box-shadow: var(--raised);
+    border-radius: var(--r-lg);
+    transition: box-shadow var(--t-med);
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.clickable:active {
+    box-shadow: var(--raised-sm);
+}
+
+.sm {
+    padding: var(--sp-sm);
+}
+
+.md {
+    padding: var(--sp-md);
+}
+
+.lg {
+    padding: var(--sp-lg);
+}

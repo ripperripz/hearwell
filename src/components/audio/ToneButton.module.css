@@ -1,0 +1,60 @@
+.toneButton {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+    background: #005555;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    transition: box-shadow var(--t-fast);
+}
+
+.resting {
+    box-shadow:
+        6px 6px 14px rgba(0, 40, 40, 0.6),
+        -6px -6px 14px rgba(255, 255, 255, 0.08);
+}
+
+.playing {
+    box-shadow:
+        inset 3px 3px 8px rgba(0, 30, 30, 0.5),
+        inset -3px -3px 8px rgba(255, 255, 255, 0.05),
+        0 0 24px rgba(254, 153, 0, 0.7);
+}
+
+.toneButton:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.ripple {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid rgba(254, 153, 0, 0.5);
+    animation: rippleOut 1.2s ease-out infinite;
+}
+
+@keyframes rippleOut {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: scale(1.8);
+        opacity: 0;
+    }
+}
+
+.icon {
+    color: rgba(255, 255, 255, 0.9);
+    z-index: 1;
+}

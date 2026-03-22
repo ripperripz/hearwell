@@ -1,0 +1,68 @@
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-md);
+    padding: var(--sp-md);
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-sm);
+}
+
+.columnLabel {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-bottom: var(--sp-xs);
+}
+
+.leftLabel {
+    color: #4dabf7;
+}
+
+.rightLabel {
+    color: #ff6b6b;
+}
+
+.cell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border-radius: var(--r-sm);
+    background: var(--bg);
+    box-shadow: var(--raised-sm);
+    font-family: var(--font-mono);
+    font-size: 13px;
+}
+
+.cellActive {
+    box-shadow: var(--pressed-sm);
+}
+
+.cellFreq {
+    font-weight: 600;
+    color: var(--text);
+}
+
+.cellStatus {
+    font-size: 16px;
+}
+
+.pending {
+    color: var(--muted);
+}
+
+.heard {
+    color: var(--success);
+}
+
+.missed {
+    color: var(--danger);
+}

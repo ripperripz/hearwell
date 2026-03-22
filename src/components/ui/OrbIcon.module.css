@@ -1,0 +1,13 @@
+.orbIcon {
+    border-radius: 50%;
+    background: var(--bg);
+    box-shadow: var(--raised);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.glowing {
+    filter: drop-shadow(0 0 12px var(--glow-color));
+}

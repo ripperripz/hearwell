@@ -1,0 +1,26 @@
+.profileRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--sp-sm) 0;
+}
+
+.rowLabel {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.rowValue {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    color: var(--text);
+    font-weight: 600;
+}
+
+.rowValueEmpty {
+    color: var(--dark2);
+}

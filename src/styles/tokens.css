@@ -1,0 +1,50 @@
+:root {
+    /* Colors */
+    --bg: #E7E5E4;
+    --light: #ffffff;
+    --dark: #c8c6c4;
+    --dark2: #b0aeac;
+    --primary: #006666;
+    --text: #1E2938;
+    --muted: #7a8494;
+    --success: #00A63D;
+    --warning: #FE9900;
+    --danger: #FF2157;
+    --orange: #FF6B35;
+    --blue: #185FA5;
+    --purple: #534AB7;
+
+    /* Neumorphic shadows */
+    --raised: 6px 6px 14px #c8c6c4, -6px -6px 14px #ffffff;
+    --raised-sm: 3px 3px 8px #c8c6c4, -3px -3px 8px #ffffff;
+    --pressed: inset 4px 4px 10px #c8c6c4, inset -4px -4px 10px #ffffff;
+    --pressed-sm: inset 2px 2px 6px #c8c6c4, inset -2px -2px 6px #ffffff;
+    --flat: 2px 2px 5px #c8c6c4, -2px -2px 5px #ffffff;
+
+    /* Spacing */
+    --sp-xs: 6px;
+    --sp-sm: 10px;
+    --sp-md: 16px;
+    --sp-lg: 24px;
+    --sp-xl: 36px;
+
+    /* Radius */
+    --r-sm: 10px;
+    --r-md: 16px;
+    --r-lg: 20px;
+    --r-xl: 24px;
+    --r-pill: 50px;
+    --r-full: 50%;
+
+    /* Typography — Space Mono for text labels, JetBrains Mono for data/numbers */
+    --font-primary: 'Space Mono', monospace;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Transitions */
+    --t-fast: 0.15s ease;
+    --t-med: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    --t-slow: 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* Font scale (for accessibility large text mode) */
+    --font-scale: 1;
+}

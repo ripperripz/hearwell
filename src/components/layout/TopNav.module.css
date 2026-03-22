@@ -1,0 +1,55 @@
+.topNav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--sp-md);
+    padding-top: calc(var(--sp-md) + 4px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-xs);
+}
+
+.logoOrb {
+    width: 32px;
+    height: 32px;
+    border-radius: var(--r-full);
+    background: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--raised-sm);
+    font-size: 16px;
+}
+
+.logoText {
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--text);
+    letter-spacing: -0.5px;
+}
+
+.logoAccent {
+    color: var(--primary);
+}
+
+.storeBtn {
+    width: 36px;
+    height: 36px;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    box-shadow: var(--raised-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    transition: box-shadow var(--t-fast), transform var(--t-fast);
+}
+
+.storeBtn:active {
+    box-shadow: var(--pressed-sm);
+    transform: scale(0.95);
+}

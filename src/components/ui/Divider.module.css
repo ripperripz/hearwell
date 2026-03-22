@@ -1,0 +1,7 @@
+.divider {
+    height: 2px;
+    background: var(--bg);
+    box-shadow: var(--flat);
+    margin: var(--sp-md) 0;
+    border-radius: 1px;
+}

@@ -1,0 +1,40 @@
+.ctaCard {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-md);
+    padding: var(--sp-md);
+    border-radius: var(--r-lg);
+    background: var(--bg);
+    box-shadow: var(--raised);
+    cursor: pointer;
+    transition: box-shadow var(--t-fast);
+}
+
+.ctaCard:active {
+    box-shadow: var(--raised-sm);
+}
+
+.ctaContent {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+}
+
+.ctaTitle {
+    font-family: var(--font-mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.ctaSubtitle {
+    font-family: var(--font-primary);
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.ctaArrow {
+    color: var(--primary);
+    flex-shrink: 0;
+}

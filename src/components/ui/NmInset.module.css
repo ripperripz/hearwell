@@ -1,0 +1,6 @@
+.nmInset {
+    background: var(--bg);
+    box-shadow: var(--pressed);
+    border-radius: var(--r-md);
+    padding: var(--sp-md);
+}

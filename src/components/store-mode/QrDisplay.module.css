@@ -1,0 +1,25 @@
+.qrContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--sp-sm);
+}
+
+.qrBox {
+    width: 160px;
+    height: 160px;
+    background: var(--bg);
+    box-shadow: var(--pressed);
+    border-radius: var(--r-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+}
+
+.qrLabel {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    text-align: center;
+}

@@ -1,0 +1,15 @@
+.avatarOrb {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--r-full);
+    background: var(--bg);
+    box-shadow: var(--raised);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-primary);
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary);
+    flex-shrink: 0;
+}

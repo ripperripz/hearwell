@@ -1,0 +1,52 @@
+.questionnaire {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 0 var(--sp-md);
+    gap: var(--sp-md);
+}
+
+.qTitle {
+    font-family: var(--font-mono);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.qSub {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: -8px;
+}
+
+.questionCard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-sm);
+}
+
+.questionNumber {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--primary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.questionText {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.5;
+}
+
+.answerRow {
+    display: flex;
+    gap: var(--sp-sm);
+}
+
+.answerRow>* {
+    flex: 1;
+}
